@@ -1,0 +1,6 @@
+[project]
+name = "camber-cli"
+version = "0.1.0"
+description = "Camber CLI installer"
+requires-python = ">=3.7"
+readme = "README.md"
